@@ -42,6 +42,22 @@ while True:
     result = first_num - second_num
     print("The Result =" , result)
 
+   elif choice == 3:
+    first_num = get_num("enter the first number: ")
+    second_num = get_num("enter the second number: ")
+
+    result = first_num * second_num
+    print("The Result =" , result)
+
+   elif choice == 4:
+    first_num = get_num("enter the first number: ")
+    second_num = get_num("enter the second number: ")
+
+    if second_num == 0:
+     print("can not divide by 0")
+    else:
+     result = first_num / second_num
+     print("The Result =" , result)
    
    elif choice == 5:
     confirm = input("Are you sure you want to exit? (y/n):").lower()
